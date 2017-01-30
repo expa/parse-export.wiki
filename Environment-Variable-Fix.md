@@ -1,0 +1,1 @@
+If you too are blocked by os.environ throwing an exception, just take out the calls to `get_env_setting` and pull the args directly. Saved my bacon!
